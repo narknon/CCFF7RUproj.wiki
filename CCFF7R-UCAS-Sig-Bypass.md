@@ -1,0 +1,1 @@
+Sideloading ucas/utoc signatures currently requires the .exe patcher found here: https://www.nexusmods.com/crisiscoreff7reunion/mods/2
